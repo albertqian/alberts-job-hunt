@@ -1,133 +1,133 @@
 {
   "Aera Technology": {
     "ats": "lever",
-    "checked": "2026-11-17",
+    "checked": "2026-11-20",
     "slug": "aeratechnology"
   },
   "Alation": {
     "ats": null,
-    "checked": "2026-11-17"
+    "checked": "2026-11-20"
   },
   "C3 AI": {
     "ats": "greenhouse",
-    "checked": "2026-11-17",
+    "checked": "2026-11-20",
     "slug": "c3iot"
   },
   "Collibra": {
     "ats": "greenhouse",
-    "checked": "2026-11-17",
+    "checked": "2026-11-20",
     "slug": "collibra"
   },
   "Confluent": {
     "ats": null,
-    "checked": "2026-11-17"
+    "checked": "2026-11-20"
   },
   "DataRobot": {
     "ats": null,
-    "checked": "2026-11-17"
+    "checked": "2026-11-20"
   },
   "Databricks": {
     "ats": "greenhouse",
-    "checked": "2026-11-17",
+    "checked": "2026-11-20",
     "slug": "databricks"
   },
   "Dataiku": {
     "ats": "greenhouse",
-    "checked": "2026-11-17",
+    "checked": "2026-11-20",
     "slug": "dataiku"
   },
   "Deel": {
     "ats": null,
-    "checked": "2026-11-17"
+    "checked": "2026-11-20"
   },
   "Eightfold AI": {
     "ats": null,
-    "checked": "2026-11-17"
+    "checked": "2026-11-20"
   },
   "FICO": {
     "ats": null,
-    "checked": "2026-11-17"
+    "checked": "2026-11-20"
   },
   "Fivetran": {
     "ats": "greenhouse",
-    "checked": "2026-11-17",
+    "checked": "2026-11-20",
     "slug": "fivetran"
   },
   "Greenhouse": {
     "ats": "greenhouse",
-    "checked": "2026-11-17",
+    "checked": "2026-11-20",
     "slug": "greenhouse"
   },
   "Gusto": {
     "ats": "greenhouse",
-    "checked": "2026-11-17",
+    "checked": "2026-11-20",
     "slug": "gusto"
   },
   "HiBob": {
     "ats": null,
-    "checked": "2026-11-17"
+    "checked": "2026-11-20"
   },
   "Lattice": {
     "ats": "greenhouse",
-    "checked": "2026-11-17",
+    "checked": "2026-11-20",
     "slug": "lattice"
   },
   "Microsoft": {
     "ats": null,
-    "checked": "2026-11-17"
+    "checked": "2026-11-20"
   },
   "Palantir": {
     "ats": "lever",
-    "checked": "2026-11-17",
+    "checked": "2026-11-20",
     "slug": "palantir"
   },
   "Pegasystems": {
     "ats": null,
-    "checked": "2026-11-17"
+    "checked": "2026-11-20"
   },
   "Provenir": {
     "ats": null,
-    "checked": "2026-11-17"
+    "checked": "2026-11-20"
   },
   "Quantexa": {
     "ats": "ashby",
-    "checked": "2026-11-17",
+    "checked": "2026-11-20",
     "slug": "quantexa"
   },
   "Rippling": {
     "ats": null,
-    "checked": "2026-11-17"
+    "checked": "2026-11-20"
   },
   "Sigma Computing": {
     "ats": "greenhouse",
-    "checked": "2026-11-17",
+    "checked": "2026-11-20",
     "slug": "sigmacomputing"
   },
   "Snowflake": {
     "ats": "ashby",
-    "checked": "2026-11-17",
+    "checked": "2026-11-20",
     "slug": "snowflake"
   },
   "Starburst": {
     "ats": "greenhouse",
-    "checked": "2026-11-17",
+    "checked": "2026-11-20",
     "slug": "starburst"
   },
   "ThoughtSpot": {
     "ats": null,
-    "checked": "2026-11-17"
+    "checked": "2026-11-20"
   },
   "Workday": {
     "ats": null,
-    "checked": "2026-11-17"
+    "checked": "2026-11-20"
   },
   "Writer": {
     "ats": "ashby",
-    "checked": "2026-11-17",
+    "checked": "2026-11-20",
     "slug": "writer"
   },
   "dbt Labs": {
     "ats": null,
-    "checked": "2026-11-17"
+    "checked": "2026-11-20"
   }
 }
