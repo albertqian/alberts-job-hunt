@@ -2,21 +2,11 @@
   "c3 ai|product marketing manager senior product marketing manager c3 code": {
     "company": "C3 AI",
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-29",
     "score": null,
     "source": "greenhouse board",
     "title": "Product Marketing Manager/Senior Product Marketing Manager - C3 Code",
     "url": "https://c3.ai/job-description/8956864002?gh_jid=8956864002",
-    "verdict": null
-  },
-  "collibra|senior technical product marketing manager": {
-    "company": "Collibra",
-    "first_seen": "2026-10-26",
-    "last_seen": "2026-10-27",
-    "score": null,
-    "source": "greenhouse board",
-    "title": "Senior Technical Product Marketing Manager",
-    "url": "https://www.collibra.com/us/en/company/careers/job-listing/?gh_jid=8176715",
     "verdict": null
   },
   "databricks|director product marketing ai": {
@@ -52,7 +42,7 @@
   "lattice|head of product marketing": {
     "company": "Lattice",
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-29",
     "score": null,
     "source": "greenhouse board",
     "title": "Head of Product Marketing",
@@ -69,16 +59,6 @@
     "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7784475003",
     "verdict": null
   },
-  "sigma computing|sr product marketing manager sigma apps": {
-    "company": "Sigma Computing",
-    "first_seen": "2026-10-26",
-    "last_seen": "2026-10-27",
-    "score": null,
-    "source": "greenhouse board",
-    "title": "Sr. Product Marketing Manager, Sigma Apps",
-    "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7784474003",
-    "verdict": null
-  },
   "snowflake|director product marketing platform": {
     "company": "Snowflake",
     "first_seen": "2026-10-26",
@@ -92,7 +72,7 @@
   "snowflake|principal product marketing manager ai": {
     "company": "Snowflake",
     "first_seen": "2026-11-24",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-29",
     "score": null,
     "source": "ashby board",
     "title": "Principal Product Marketing Manager - AI",
@@ -142,7 +122,7 @@
   "writer|product marketing lead": {
     "company": "Writer",
     "first_seen": "2026-10-26",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-29",
     "score": null,
     "source": "ashby board",
     "title": "Product marketing lead",
